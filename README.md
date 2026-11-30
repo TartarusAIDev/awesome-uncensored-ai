@@ -68,6 +68,8 @@ Run models locally, or serve them behind an OpenAI-compatible endpoint.
 - [LM Studio](https://lmstudio.ai) — Desktop app with a local server.
 - [text-generation-webui](https://github.com/oobabooga/text-generation-webui) —
   Batteries-included local UI and API.
+- [Unchain](https://unchain-ai.com) **(hosted)** — Uncensored chat model behind an
+  OpenAI-compatible API (streaming, tool calls); keys are issued in a Telegram bot.
 - [KoboldCpp](https://github.com/LostRuins/koboldcpp) — Single-binary llama.cpp
   wrapper with a built-in API.
 
