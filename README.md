@@ -37,6 +37,8 @@ Terminal- and editor-based agents that read, write and run code.
   instead of refusals; crypto-only billing, no KYC.
 - [Aider](https://github.com/Aider-AI/aider) — Pair-programming in your terminal;
   bring your own model.
+- [Nodecode](https://github.com/nodecode-ai/nodecode) - Open-source (MIT) terminal agent that rewrites itself in Lisp;
+  runs any OpenAI-, Anthropic- or Google-compatible model, local or hosted.
 - [OpenHands](https://github.com/All-Hands-AI/OpenHands) — Autonomous software
   agent; runs any OpenAI-compatible backend.
 - [Cline](https://github.com/cline/cline) — Agentic coding inside VS Code; works
