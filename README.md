@@ -43,6 +43,10 @@ Terminal- and editor-based agents that read, write and run code.
   with local and self-hosted endpoints.
 - [Continue](https://github.com/continuedev/continue) — Open-source IDE
   autocomplete and chat; point it at any model.
+- [Orrevan](https://orrevan.com) **(hosted)** — Terminal coding agent CLI
+  (`npm i -g orrevan`) plus an OpenAI-compatible API (`https://orrevan.com/api/v1`)
+  with uncensored and abliterated models. Pay-as-you-go, no subscription
+  required; not every model is equally unfiltered.
 
 ## SDKs and tooling
 
